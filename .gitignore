@@ -115,3 +115,6 @@ doctrees/
 
 # Project specific
 logs/
+
+# My env file
+exercise0/.env
